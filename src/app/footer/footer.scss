@@ -1,0 +1,37 @@
+.controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px; // Space between buttons
+  padding: 10px;
+
+  .btn {
+    font-weight: bold;
+    background-color: rgba(86, 112, 120, 0.57);
+    /* border: 1px solid rgb(3, 50, 83);*/
+    padding: 10px 20px;
+    border-radius: 50px;
+    box-shadow: 0 4px 5px rgba(0, 0, 0, 0.65); // Shadow
+    transition: all 0.3s ease; // Animation for focus/hover
+    cursor: pointer;
+    font-size: 16px;
+    font-family: Roboto, serif;
+    color: #ffffff;
+    /* Reset básico de botón (anula estilos nativos) */
+    -webkit-appearance: none;
+    appearance: none;
+    border: 1px solid rgb(255, 255, 255);
+    outline: none;
+    /* end */
+
+    backdrop-filter: blur(5px);
+
+    &:hover,
+    &:focus {
+      transform: translateY(-2px); // Slight lift effect
+      //box-shadow: 0 6px 5px rgba(0, 0, 0, 0.3); // Enhanced shadow on focus/hover
+      outline: none; // Remove default focus outline
+      font-weight: bold;
+    }
+  }
+}

@@ -1,0 +1,39 @@
+/*:host {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+}*/
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100vh;
+}
+
+.request {
+  cursor: pointer;
+  fill: #fa0303;
+  box-shadow: 0 4px 5px rgba(0, 0, 0, 0.65); // Shadow
+}
+
+.enable {
+  opacity: 1;
+}
+
+.disable {
+  opacity: 0;
+}
+
+.with_vpn{
+
+}
+.without_vpn{
+
+}
+
+.flow_1
+{
+
+}
